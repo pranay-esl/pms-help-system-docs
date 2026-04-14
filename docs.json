@@ -1,0 +1,19 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "PMS Help System Docs",
+  "theme": "mint",
+  "colors": {
+    "primary": "#2563EB"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Documentation",
+        "pages": [
+          "docs/index",
+          "docs/HELP_SYSTEM_COMPLETE_GUIDE"
+        ]
+      }
+    ]
+  }
+}
